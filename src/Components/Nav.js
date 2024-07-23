@@ -173,7 +173,9 @@ function Navbar() {
                       {productOptions.map((option) => (
                         <MenuItem
                           key={option}
-                          onClick={handleCloseResponsiveProductsMenu}
+                          onClick={() => {
+                            navigate("/product");
+                          }}
                           sx={{ color: "black" }} // Ensure text is readable
                         >
                           {option}
@@ -219,7 +221,6 @@ function Navbar() {
                 <div key={page}>
                   <Button
                     onClick={handleOpenProductsMenu}
-                    
                     sx={{
                       my: 0,
                       color: "white",
@@ -258,7 +259,9 @@ function Navbar() {
                     {productOptions.map((option) => (
                       <MenuItem
                         key={option}
-                        onClick={handleCloseProductsMenu}
+                        onClick={() => {
+                          navigate("/product");
+                        }}
                         sx={{ color: "black" }} // Ensure text is readable
                       >
                         {option}
