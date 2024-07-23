@@ -13,6 +13,7 @@ import {
 import Footer from "./Components/Footer";
 import Nav from "./Components/Nav";
 import Contact from "./Components/Contact";
+import ProductJ from "./Components/ProductJ";
 function App() {
   return (
     <BrowserRouter>
@@ -24,6 +25,7 @@ function App() {
         <Route path="/" element={<HomePage />} />
 
         <Route path="/contact-us" element={<Contact></Contact>} />
+        <Route path="/product" element={<ProductJ></ProductJ>} />
       </Routes>
 
       <Footer></Footer>

@@ -285,6 +285,14 @@ width: 100%;
     width: 90%;
   }
 }
+/* slider.css */
+
+
+.slick-prev:before, .slick-next:before {
+  color: black !important; /* Change the arrow icon color to black */
+  
+}
+
 .nac{
   background-color:#d8e6ed !important;
 }
