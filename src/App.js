@@ -1,18 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
-
+import React from "react";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./App.css";
+import HomePage from "./Components/HomePage";
+import Feed from "./Components/Feed";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Navigate,
+  Outlet,
+} from "react-router-dom";
+import Footer from "./Components/Footer";
+import Nav from "./Components/Nav";
+import Contact from "./Components/Contact";
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-         Dipisha Coming Soon !
-        </p>
-       
-       
-      </header>
-    </div>
+    <BrowserRouter>
+      <Nav />
+
+      <Routes>
+        <Route path="/about-us" element={<Feed />} />
+
+        <Route path="/" element={<HomePage />} />
+
+        <Route path="/contact-us" element={<Contact></Contact>} />
+      </Routes>
+
+      <Footer></Footer>
+    </BrowserRouter>
   );
 }
 
