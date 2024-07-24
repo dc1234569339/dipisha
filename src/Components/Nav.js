@@ -81,9 +81,9 @@ function Navbar() {
             }}
           >
             <img
-              src="dipisha.jpg"
+              src="dipisha.png"
               alt="Dipisha Logo"
-              style={{ height: "140px", marginRight: "10px" }}
+              style={{ height: "100px", marginRight: "10px",marginTop:"0.5rem" }}
             />
           </Box>
 

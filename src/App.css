@@ -292,6 +292,11 @@ width: 100%;
   color: black !important; /* Change the arrow icon color to black */
   
 }
+/* Add this to your CSS file */
+.image-container:hover .zoom-image {
+  transform: scale(1.5); /* Increase the size by 10% */
+}
+
 
 .nac{
   background-color:#d8e6ed !important;

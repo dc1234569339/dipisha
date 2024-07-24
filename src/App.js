@@ -30,7 +30,7 @@ function App() {
 
       <Footer></Footer>
     </BrowserRouter>
-  );
+  ); 
 }
 
 export default App;

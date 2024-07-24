@@ -4,12 +4,12 @@ import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { Typography } from "@mui/material";
 
-function ProductJ({ categories, heading }) {
+function Product({ categories, heading }) {
   const settings = {
     dots: false,
     infinite: false,
     speed: 500,
-    slidesToShow: 3,
+    slidesToShow: 4,
     slidesToScroll: 1,
     autoplay: false,
     autoplaySpeed: 3000,
@@ -52,40 +52,43 @@ function ProductJ({ categories, heading }) {
           textAlign: "center",
         }}
       >
-        {heading} {/* Display the heading passed as a prop */}
+        {heading}
       </Typography>
       <Slider {...settings} style={{ marginLeft: "1rem", marginRight: "1rem" }}>
         {categories.map((category, index) => (
-          <div key={index} style={{ padding: "0 0px" }}>
+          <div key={index} style={{ padding: "0 10px" }}>
             <div
               style={{
                 textAlign: "center",
                 backgroundColor: "#edd8d8",
                 borderRadius: "8px",
                 padding: "10px",
-                height: "55vh",
+                height: "250px", // Fixed height for consistency
                 display: "flex",
                 flexDirection: "column",
                 alignItems: "center",
                 justifyContent: "center",
               }}
+              className="image-container"
             >
               <img
                 src={category.image}
                 alt={category.name}
                 style={{
-                  width: "90%",
-                  height: "80%",
-                  objectFit: "cover",
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "contain", // Use "cover" to fill the container
                   borderRadius: "8px",
-                  marginBottom: "10px",
+                  transition: "transform 0.3s ease-in-out",
                 }}
+                className="zoom-image"
               />
               <Typography
                 variant="h6"
                 sx={{
                   fontWeight: "bold",
                   color: "#333333",
+                  marginTop: "10px",
                 }}
               >
                 {category.name}
@@ -98,4 +101,4 @@ function ProductJ({ categories, heading }) {
   );
 }
 
-export default ProductJ;
+export default Product;
