@@ -39,7 +39,7 @@ function Product({ categories, heading }) {
       style={{
         width: "100%",
         padding: "0 15px",
-        backgroundColor: "#edd8d8",
+        backgroundColor: "white",
         height: "auto",
       }}
     >
@@ -60,7 +60,7 @@ function Product({ categories, heading }) {
             <div
               style={{
                 textAlign: "center",
-                backgroundColor: "#edd8d8",
+                backgroundColor: "white",
                 borderRadius: "8px",
                 padding: "10px",
                 height: "250px", // Fixed height for consistency
@@ -74,13 +74,7 @@ function Product({ categories, heading }) {
               <img
                 src={category.image}
                 alt={category.name}
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "contain", // Use "cover" to fill the container
-                  borderRadius: "8px",
-                  transition: "transform 0.3s ease-in-out",
-                }}
+              
                 className="zoom-image"
               />
               <Typography

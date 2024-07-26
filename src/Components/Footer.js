@@ -20,7 +20,7 @@ function Footer() {
         textAlign: "left", // Aligning content to the left
         display: "flex",
         flexDirection: "column",
-        minHeight: "7vh", // Ensures the footer extends to the bottom of the viewport
+        minHeight: "4vh", // Ensures the footer extends to the bottom of the viewport
       }}
     >
       <Container
@@ -51,7 +51,7 @@ function Footer() {
                 color="inherit"
                 underline="hover"
               >
-                About Us
+                About
               </MuiLink>
             </Typography>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
@@ -64,26 +64,7 @@ function Footer() {
                 Our Products
               </MuiLink>
             </Typography>
-            <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
-              <MuiLink
-                component={Link}
-                to="/blog"
-                color="inherit"
-                underline="hover"
-              >
-                Blog
-              </MuiLink>
-            </Typography>
-            <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
-              <MuiLink
-                component={Link}
-                to="/why-us"
-                color="inherit"
-                underline="hover"
-              >
-                Why Us
-              </MuiLink>
-            </Typography>
+
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               <MuiLink
                 component={Link}
@@ -99,38 +80,27 @@ function Footer() {
           {/* Right column for additional information */}
           <Grid item xs={12} sm={6} md={6}>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
-              Contact Us: <PhoneIcon /> (123) 456-7890
+              Contact Us: <PhoneIcon />
+              981 949 0635
             </Typography>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
-              Email Us: <EmailIcon /> info@example.com
+              Email Us: <EmailIcon />{" "}
+              <a href="mailto:dipishafashline@gmail.com">
+                dipishafashline@gmail.com
+              </a>
             </Typography>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
-              🔒{" "}
-              <MuiLink
-                component={Link}
-                to="/privacy-policy"
-                color="inherit"
-                underline="hover"
-              >
-                Privacy Policy
-              </MuiLink>
+              🔒 Privacy Policy
             </Typography>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
-              📜{" "}
-              <MuiLink
-                component={Link}
-                to="/terms-of-service"
-                color="inherit"
-                underline="hover"
-              >
-                Terms of Service
-              </MuiLink>
+              📜 Terms of Service
             </Typography>
           </Grid>
         </Grid>
 
         <Typography variant="body2" sx={{ mt: 2, fontWeight: "bold" }}>
-          © {new Date().getFullYear()} Your Company Name. All rights reserved.
+          © {new Date().getFullYear()} Dipisha Fashline Enterprises LLP. All
+          rights reserved.
         </Typography>
       </Container>
     </Box>

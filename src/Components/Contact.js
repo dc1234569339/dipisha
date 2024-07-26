@@ -94,7 +94,7 @@ function Contact() {
           <Grid item xs={12} md={3}>
             <Box>
               <img
-                src="dipisha-logo.jpg"
+                src="dipisha.png"
                 alt="Company Logo"
                 style={{ width: "100%", maxWidth: "200px" }}
               />
@@ -121,11 +121,13 @@ function Contact() {
             </Typography>
             <Typography
               variant="body1"
-              sx={{ marginTop: "1rem", textAlign: "center" }}
+              paragraph
+              sx={{ textAlign: "center" }}
+              className="abtp"
             >
-              Dipisha Fashline Enterprises LLP
-              <br />
-              I-104, Shree Rajlaxmi Complex, Kalher, Bhiwandi 421 302
+              Dipisha Fashline Enterprises LLP <br />
+              Bldg I, Gala no.104, Shree Rajlaxmi Complex, Kalher, <br />
+              Bhiwandi 421302, Maharashtra, India
             </Typography>
           </Grid>
           <Grid item xs={12} md={6}>

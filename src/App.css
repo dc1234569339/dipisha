@@ -296,7 +296,16 @@ width: 100%;
 .image-container:hover .zoom-image {
   transform: scale(1.5); /* Increase the size by 10% */
 }
+.zoom-image
+{
+      width: 53vw !important;
+                  height: 42vh;
+                  object-fit: fill;
+                  border-radius: 8px;
+                  transition: transform 0.3s ease-in-out;
+                  overflow: hidden;
 
+}
 
 .nac{
   background-color:#d8e6ed !important;

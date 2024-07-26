@@ -14,6 +14,7 @@ import Footer from "./Components/Footer";
 import Nav from "./Components/Nav";
 import Contact from "./Components/Contact";
 import ProductJ from "./Components/ProductJ";
+import Scarf from "./Components/Scarf";
 function App() {
   return (
     <BrowserRouter>
@@ -25,7 +26,8 @@ function App() {
         <Route path="/" element={<HomePage />} />
 
         <Route path="/contact-us" element={<Contact></Contact>} />
-        <Route path="/product" element={<ProductJ></ProductJ>} />
+        <Route path="/jewelry" element={<ProductJ></ProductJ>} />
+        <Route path="/scarf" element={<Scarf></Scarf>} />
       </Routes>
 
       <Footer></Footer>

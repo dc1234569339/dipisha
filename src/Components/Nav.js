@@ -13,7 +13,7 @@ import {
 import MenuIcon from "@mui/icons-material/Menu";
 import { useNavigate } from "react-router-dom";
 
-const pages = ["Home", "About Us", "Products", "Blog", "Contact Us"];
+const pages = ["Home", "About Us", "Products", "Contact Us"];
 const productOptions = ["Jewelry", "Scarf"];
 
 function Navbar() {
@@ -174,7 +174,7 @@ function Navbar() {
                         <MenuItem
                           key={option}
                           onClick={() => {
-                            navigate("/product");
+                             navigate(`/${option.toLowerCase().replace(/ /g, "-")}`);
                           }}
                           sx={{ color: "black" }} // Ensure text is readable
                         >
@@ -260,7 +260,9 @@ function Navbar() {
                       <MenuItem
                         key={option}
                         onClick={() => {
-                          navigate("/product");
+                          navigate(
+                            `/${option.toLowerCase().replace(/ /g, "-")}`
+                          );
                         }}
                         sx={{ color: "black" }} // Ensure text is readable
                       >

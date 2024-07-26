@@ -10,19 +10,24 @@ const categoriesNecklace = [
   { name: "", image: "n6.jpeg" },
   { name: "", image: "n7.jpeg" },
   { name: "", image: "n8.jpeg" },
+  { name: "", image: "n9.jpg" },
+  { name: "", image: "n10.jpg" },
+  { name: "", image: "n11.jpg" },
+  { name: "", image: "n12.jpg" },
+  { name: "", image: "n13.jpg" },
+  { name: "", image: "n14.jpg" },
+  { name: "", image: "n15.jpg" },
 ];
 const Earings = [
-  { name: "", image: "e1.jpeg" },
-  { name: "", image: "e2.jpeg" },
-  { name: "", image: "e3.jpeg" },
-  { name: "", image: "e4.jpeg" },
-  { name: "", image: "e5.jpeg" },
-  { name: "", image: "e6.jpeg" },
-  { name: "", image: "e7.jpeg" },
-  { name: "", image: "e8.jpeg" },
+  { name: "", image: "e1.png" },
+  { name: "", image: "e2.png" },
+  { name: "", image: "e3.png" },
+  { name: "", image: "e4.png" },
+  { name: "", image: "e5.png" },
+  { name: "", image: "e6.png" },
+  { name: "", image: "e7.png" },
+  { name: "", image: "e8.png" },
 
-  { name: "", image: "e9.jpeg" },
-  { name: "", image: "e10.jpeg" }
 ];
 const Bags = [
   { name: "", image: "b1.jpeg" },
@@ -60,10 +65,15 @@ const Hair = [
   { name: "", image: "h15.png" },
   { name: "", image: "h16.png" },
   { name: "", image: "h17.png" },
-  { name: "", image: "h18.png" },
   { name: "", image: "h19.png" },
   { name: "", image: "h20.png" },
-  { name: "", image: "h21.png" },
+];
+const Bangles = [
+  { name: "", image: "g1.png" },
+  { name: "", image: "g2.png" },
+  { name: "", image: "g3.png" },
+  { name: "", image: "g4.png" },
+  { name: "", image: "g5.png" },
 ];
 function ProductJ() {
   return (
@@ -71,6 +81,7 @@ function ProductJ() {
       <Product categories={categoriesNecklace} heading="Necklace" />
       <Product categories={Earings} heading="Earings" />
       <Product categories={Bags} heading="Bags" />
+      <Product categories={Bangles} heading="Bangles" />
       <Product categories={Hair} heading="Hair Accessories" />
     </div>
   );
