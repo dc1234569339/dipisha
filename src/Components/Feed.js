@@ -1,7 +1,7 @@
-import React from 'react'
+import React from "react";
 import { Typography, Box, Grid } from "@mui/material";
 
-function Feed() { 
+function Feed() {
   return (
     <>
       <Box sx={{ padding: "2rem", backgroundColor: "#112C50" }}>
@@ -35,9 +35,14 @@ function Feed() {
               sx={{
                 color: "#E8E8E8",
                 marginTop: "0.5rem",
-                fontSize: "1.2rem", // Increase font size
-                lineHeight: "2", // Increase line height
-                textAlign: "justify", // Optional: justify text alignment for a cleaner look
+                fontSize: "1.2rem",
+                lineHeight: "2.5",
+                textAlign: {
+                  xs: "left",
+                  md: "justify",
+                },
+                fontWeight: "600",
+                hyphens: "auto",
               }}
             >
               At Dipisha Fashline Enterprises LLP, we are dedicated to
@@ -60,7 +65,7 @@ function Feed() {
             fontWeight: "bold",
           }}
         >
-          Mission Statement
+         Our Mission 
         </Typography>
         <Grid container spacing={2} alignItems="center">
           <Grid item xs={12} md={4}>
@@ -80,9 +85,14 @@ function Feed() {
               sx={{
                 color: "#1e2b46",
                 marginTop: "0.5rem",
-                fontSize: "1.2rem", // Increase font size
-                lineHeight: "2", // Increase line height
-                textAlign: "justify", // Optional: justify text alignment for a cleaner look
+                fontSize: "1.2rem",
+                lineHeight: "2.5",
+                textAlign: {
+                  xs: "left",
+                  md: "justify",
+                },
+                fontWeight: "600",
+                hyphens: "auto",
               }}
             >
               Our mission is to provide the highest quality scarves and jewelry
@@ -107,7 +117,7 @@ function Feed() {
             fontWeight: "bold",
           }}
         >
-          Vision Statement
+        Our Vision 
         </Typography>
         <Grid container spacing={2} alignItems="center">
           <Grid item xs={12} md={4}>
@@ -127,9 +137,14 @@ function Feed() {
               sx={{
                 color: "#E8E8E8",
                 marginTop: "0.5rem",
-                fontSize: "1.2rem", // Increase font size
-                lineHeight: "2", // Increase line height
-                textAlign: "justify", // Optional: justify text alignment for a cleaner look
+                fontSize: "1.2rem",
+                lineHeight: "2.5",
+                textAlign: {
+                  xs: "left",
+                  md: "justify",
+                },
+                fontWeight: "600",
+                hyphens: "auto",
               }}
             >
               Our vision is to be a leading global exporter of scarves and
@@ -145,7 +160,6 @@ function Feed() {
       </Box>
     </>
   );
-
 }
 
-export default Feed
+export default Feed;

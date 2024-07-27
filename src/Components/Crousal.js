@@ -11,7 +11,7 @@ function Crousal() {
             {" "}
             <img
               className="image s"
-              src={"hero.png"}
+              src={"/hero.png"}
               alt="First slide"
               resize
               car

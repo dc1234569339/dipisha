@@ -1,13 +1,8 @@
 import emailjs from "emailjs-com";
 import React, { useState } from "react";
-import {
-  Box,
-  Typography,
-  Grid,
-  TextField,
-  Button,
-  Divider,
-} from "@mui/material";
+import { Box, Typography, Grid, TextField, Button } from "@mui/material";
+import PhoneIcon from "@mui/icons-material/Phone";
+import EmailIcon from "@mui/icons-material/Email";
 
 function Contact() {
   const EMAILJS_SERVICE_ID = process.env.REACT_APP_EMAILJS_SERVICE_ID;
@@ -46,15 +41,9 @@ function Contact() {
         customParam1: data.contactNumber, // Add customParam1 to emailParams
       };
 
-      const response = await emailjs.send(
-        EMAILJS_SERVICE_ID,
-        EMAILJS_TEMPLATE_ID,
-        emailParams
-      );
+      await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, emailParams);
 
-      // alert("Email sent successfully:", data.contactNumber);
       setFormData({
-        // Reset the form data to empty strings
         name: "",
         email: "",
         subject: "",
@@ -62,17 +51,15 @@ function Contact() {
         contactNumber: "",
       });
       setsent("✔️ Email sent successfully ");
-      // Display a success message to the user or perform other actions after successful email sending
     } catch (error) {
       console.error("Error sending email:", error);
-      // Handle the error, show an error message, etc.
       setsent("Failed Try Again");
     }
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    sendEmail(formData); // Call the sendEmail function we created earlier
+    sendEmail(formData);
   };
 
   return (
@@ -89,57 +76,78 @@ function Contact() {
           className="iframe hero-mid"
         ></iframe>
       </div>
-      <Box sx={{ padding: "2rem", backgroundColor: "white" }}>
+      <Box sx={{ paddingTop: "2rem", backgroundColor: "white" }}>
         <Grid container spacing={4}>
-          <Grid item xs={12} md={3}>
-            <Box>
-              <img
-                src="dipisha.png"
-                alt="Company Logo"
-                style={{ width: "100%", maxWidth: "200px" }}
-              />
+          <Grid item xs={12} md={6} sx={{ backgroundColor: "white" }}>
+            <Box
+              sx={{
+                padding: 3,
+                maxWidth: 800,
+                margin: "0 1rem",
+                textAlign: "left",
+              }}
+            >
+              <Typography
+                variant="h4"
+                gutterBottom
+                sx={{ textAlign: "center" }}
+                className="cnt1"
+              >
+                Connect With Us
+              </Typography>
+
+              <Typography variant="h5" className="cnt">
+                Our Address
+              </Typography>
+              <Typography variant="body1" paragraph className="abtp">
+                Dipisha Fashline Enterprises LLP <br />
+                Bldg I, Gala no.104, Shree Rajlaxmi Complex, Kalher, <br />
+                Bhiwandi 421302, Maharashtra, India
+              </Typography>
+
+              <Typography variant="h5" gutterBottom className="cnt">
+                Tel:
+              </Typography>
+              <Typography variant="body1" paragraph className="abtp">
+                <PhoneIcon /> 702 145 3815
+              </Typography>
+
+              <Typography variant="h5" gutterBottom className="cnt">
+                Mob:
+              </Typography>
+              <Typography variant="body1" paragraph className="abtp">
+                <PhoneIcon /> 981 949 0635
+              </Typography>
+
+              <Typography variant="h5" gutterBottom className="cnt">
+                Email:
+              </Typography>
+              <Typography variant="body1" paragraph className="abtp">
+                <EmailIcon />
+                <a href="mailto:dipishafashline@gmail.com">
+                  {" "}
+                  dipishafashline@gmail.com
+                </a>
+              </Typography>
             </Box>
-            <Divider sx={{ marginY: "1rem" }} />
-            <Typography variant="h6" component="h2" sx={{ marginTop: "1rem" }}>
-              CONTACT US
-            </Typography>
-            <div variant="body1" sx={{ marginTop: "1rem" }}>
-              Contact us: +91 981 949 0635
-              <br />
-              +91 702 145 3815
-              <br />
-              Write us: dipishafashline@gmail.com
-            </div>
           </Grid>
-          <Grid item xs={12} md={3}>
-            <Typography
-              variant="h6"
-              component="h2"
-              sx={{ marginTop: "1rem", textAlign: "center" }}
-            >
-              OFFICE ADDRESS
-            </Typography>
-            <Typography
-              variant="body1"
-              paragraph
-              sx={{ textAlign: "center" }}
-              className="abtp"
-            >
-              Dipisha Fashline Enterprises LLP <br />
-              Bldg I, Gala no.104, Shree Rajlaxmi Complex, Kalher, <br />
-              Bhiwandi 421302, Maharashtra, India
-            </Typography>
-          </Grid>
-          <Grid item xs={12} md={6}>
+          <Grid
+            item
+            xs={12}
+            md={6}
+            sx={{
+              backgroundColor: "#112C50",
+              width: "100%",
+            }}
+          >
             <Box
               className="form-container"
               sx={{
                 padding: "2rem",
-                backgroundColor: "white",
+                backgroundColor: "#112C50",
                 borderRadius: "8px",
-
-                width: { xs: "100%", sm: "80%", md: "90%" }, // Increased width for larger screens
-                margin: "0 auto", // Center the form container
+                width: { xs: "100%", sm: "80%", md: "90%" },
+                margin: "0 auto",
               }}
             >
               <Typography
@@ -148,16 +156,17 @@ function Contact() {
                 sx={{
                   marginBottom: "1rem",
                   textAlign: "center",
-                  color: "#8B4513",
+                  color: "#EF6602",
                 }}
+                className="cnt1"
               >
-                Send a Message To Us!
+                Reach Out To Us
               </Typography>
               <Typography
                 variant="body2"
                 sx={{
                   textAlign: "center",
-                  color: "green",
+                  color: "white",
                   marginBottom: "1rem",
                 }}
               >
@@ -173,6 +182,23 @@ function Contact() {
                   required
                   margin="normal"
                   variant="outlined"
+                  InputProps={{
+                    style: { color: "#d8e6ed" },
+                    sx: {
+                      "& .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "white",
+                      },
+                      "&:hover .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                      "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                    },
+                  }}
+                  InputLabelProps={{
+                    style: { color: "#d8e6ed" },
+                  }}
                 />
                 <TextField
                   fullWidth
@@ -183,6 +209,23 @@ function Contact() {
                   required
                   margin="normal"
                   variant="outlined"
+                  InputProps={{
+                    style: { color: "#d8e6ed" },
+                    sx: {
+                      "& .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "white",
+                      },
+                      "&:hover .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                      "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                    },
+                  }}
+                  InputLabelProps={{
+                    style: { color: "#d8e6ed" },
+                  }}
                 />
                 <TextField
                   fullWidth
@@ -197,6 +240,23 @@ function Contact() {
                     pattern: "\\d{10}",
                     title: "Please enter a valid 10-digit contact number.",
                   }}
+                  InputProps={{
+                    style: { color: "#d8e6ed" },
+                    sx: {
+                      "& .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "white",
+                      },
+                      "&:hover .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                      "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                    },
+                  }}
+                  InputLabelProps={{
+                    style: { color: "#d8e6ed" },
+                  }}
                 />
                 <TextField
                   fullWidth
@@ -207,6 +267,23 @@ function Contact() {
                   required
                   margin="normal"
                   variant="outlined"
+                  InputProps={{
+                    style: { color: "#d8e6ed" },
+                    sx: {
+                      "& .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "white",
+                      },
+                      "&:hover .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                      "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                    },
+                  }}
+                  InputLabelProps={{
+                    style: { color: "#d8e6ed" },
+                  }}
                 />
                 <TextField
                   fullWidth
@@ -219,13 +296,35 @@ function Contact() {
                   variant="outlined"
                   multiline
                   rows={4}
+                  InputProps={{
+                    style: { color: "#d8e6ed" },
+                    sx: {
+                      "& .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "white",
+                      },
+                      "&:hover .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                      "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
+                        borderColor: "#EF6602",
+                      },
+                    },
+                  }}
+                  InputLabelProps={{
+                    style: { color: "#d8e6ed" },
+                  }}
                 />
                 <Button
                   type="submit"
                   variant="contained"
-                  color="primary"
                   fullWidth
-                  sx={{ marginTop: "1rem" }}
+                  sx={{
+                    marginTop: "1rem",
+                    backgroundColor: "#EF6602", // Custom background color
+                    "&:hover": {
+                      backgroundColor: "#a54701", // Darker shade on hover
+                    },
+                  }}
                 >
                   Send Email
                 </Button>

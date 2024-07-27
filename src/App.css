@@ -110,6 +110,49 @@ p {
  opacity: 0.9;
 
 }
+.abtp{
+  word-spacing: 0.2rem !important;
+  line-height: 1.8rem !important; 
+  font-weight: 550 !important;
+  text-align: left;
+
+}
+@media screen and (max-width: 425px) {
+ .abtp{
+font-size: 0.8rem !important;
+ }
+ .cnt{
+  font-weight: 500 !important;
+  font-weight: 500 !important;
+ }
+ .cnt1{
+  font-size: 1.8rem !important;
+  font-weight: 600 !important;
+ }
+}
+
+
+.abt{
+  font-weight: 900 !important;
+  font-size: 2.5rem!important;
+color:#936b08
+
+;
+}
+
+@media screen and (min-width: 768px) {
+
+.cnt1{
+  font-weight: 800 !important;
+  font-size: 1.9rem !important;
+}
+.cnt{
+  font-weight: 700 !important;
+  font-size: 2.3rem !important;
+  margin-top: 1.5rem !important;
+}
+
+}
 .bg{
   background-size: cover;
    height: 100%;
@@ -231,11 +274,17 @@ cursor: pointer;
 .invalid{
   margin-bottom: 2rem;
 }
-.image{
-  width: 100%; /* Ensure the container spans the full width */
+
+  .image{
+  width: 100% !important; /* Ensure the container spans the full width */
     max-width: 100%; /* Ensure the image itself doesn't exceed its natural size */
     overflow: hidden;
+    height: 500px;
+    object-fit: fill;
 }
+
+
+
 .about{
 width: 100%;
 
@@ -308,7 +357,7 @@ width: 100%;
 }
 
 .nac{
-  background-color:#d8e6ed !important;
+  background-color:#f5f5dc !important;
 }
 .ttt{
   font-family: Copperplate, Papyrus, fantasy !important;
