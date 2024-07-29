@@ -355,6 +355,14 @@ width: 100%;
                   overflow: hidden;
 
 }
+@media (max-width: 425px) {
+  .cmp{
+display: none;
+}
+
+}
+
+
 .slider {
   display: flex;
   transition: all 0.5s ease; /* Smooth sliding transition */

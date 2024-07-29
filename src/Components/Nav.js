@@ -1,4 +1,4 @@
-import React, { useState, useRef } from "react";
+import React, { useState } from "react";
 import {
   AppBar,
   Toolbar,
@@ -12,7 +12,7 @@ import {
 } from "@mui/material";
 import MenuIcon from "@mui/icons-material/Menu";
 import { useNavigate } from "react-router-dom";
-
+import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
 const pages = ["Home", "About Us", "Products", "Contact Us"];
 const productOptions = ["Jewelry", "Scarf"];
 
@@ -20,10 +20,6 @@ function Navbar() {
   const navigate = useNavigate();
   const [anchorElNav, setAnchorElNav] = useState(null);
   const [anchorElProducts, setAnchorElProducts] = useState(null);
-  const [anchorElResponsiveProducts, setAnchorElResponsiveProducts] =
-    useState(null);
-  const [menuOpen, setMenuOpen] = useState(false);
-  const timeoutRef = useRef(null);
 
   const handleOpenNavMenu = (event) => {
     setAnchorElNav(event.currentTarget);
@@ -34,36 +30,11 @@ function Navbar() {
   };
 
   const handleOpenProductsMenu = (event) => {
-    clearTimeout(timeoutRef.current);
     setAnchorElProducts(event.currentTarget);
-    setMenuOpen(true);
   };
 
   const handleCloseProductsMenu = () => {
-    timeoutRef.current = setTimeout(() => {
-      setMenuOpen(false);
-      setAnchorElProducts(null);
-    }, 200); // Delay closing to handle hover transition
-  };
-
-  const handleOpenResponsiveProductsMenu = (event) => {
-    setAnchorElResponsiveProducts(event.currentTarget);
-  };
-
-  const handleCloseResponsiveProductsMenu = () => {
-    setAnchorElResponsiveProducts(null);
-  };
-
-  const handleMouseEnterMenu = () => {
-    clearTimeout(timeoutRef.current);
-    setMenuOpen(true);
-  };
-
-  const handleMouseLeaveMenu = () => {
-    timeoutRef.current = setTimeout(() => {
-      setMenuOpen(false);
-      setAnchorElProducts(null);
-    }, 200); // Delay closing to handle hover transition
+    setAnchorElProducts(null);
   };
 
   return (
@@ -75,7 +46,7 @@ function Navbar() {
             href=""
             sx={{
               display: "flex",
-              justifyContent:"flex-end",
+              alignItems: "center",
               textDecoration: "none",
               mr: 1,
             }}
@@ -83,16 +54,33 @@ function Navbar() {
             <img
               src="dipisha.png"
               alt="Dipisha Logo"
-              style={{ height: "70px", margin:"1.5px"}}
+              style={{ height: "70px", margin: "1.5px" }}
             />
           </Box>
+
+          {/* Company Name */}
+          <Typography
+            variant="h6"
+            component="div"
+            sx={{
+              flexGrow: 1,
+              textAlign: "center",
+              fontWeight: "bold",
+              color: "black",
+              display: { xs: "none", md: "block" }, // Hide on small screens
+            }}
+            className="cmp"
+          >
+            Dipisha Fashline Enterprises LLP
+          </Typography>
 
           {/* Responsive Menu Icon and Menu */}
           <Box
             sx={{
-              flexGrow: 1,
               display: { xs: "flex", md: "none" },
+              alignItems: "center",
               justifyContent: "flex-end",
+              flexGrow: 1, // Ensure space is taken up so the icon stays right-aligned
             }}
           >
             <IconButton
@@ -102,7 +90,7 @@ function Navbar() {
               aria-haspopup="true"
               onClick={handleOpenNavMenu}
               color="inherit"
-              sx={{ color: "black", fontWeight: "bold" }} // Change icon color to black
+              sx={{ color: "black", fontWeight: "bold" }}
             >
               <MenuIcon />
             </IconButton>
@@ -129,60 +117,15 @@ function Navbar() {
             >
               {pages.map((page) =>
                 page === "Products" ? (
-                  <Box
-                    key={page}
-                    onMouseEnter={handleMouseEnterMenu}
-                    onMouseLeave={handleMouseLeaveMenu}
-                  >
-                    <MenuItem
-                      onClick={handleOpenResponsiveProductsMenu}
-                      onMouseEnter={handleMouseEnterMenu}
-                      onMouseLeave={handleMouseLeaveMenu}
+                  <MenuItem key={page} onClick={handleOpenProductsMenu}>
+                    <Typography
+                      variant="body1"
+                      textAlign="center"
+                      sx={{ fontWeight: "bold" }}
                     >
-                      <Typography
-                        variant="body1"
-                        textAlign="center"
-                        sx={{ fontWeight: "bold" }} // Set font weight to bold
-                      >
-                        {page}
-                      </Typography>
-                    </MenuItem>
-                    <Menu
-                      id="responsive-products-menu"
-                      anchorEl={anchorElResponsiveProducts}
-                      anchorOrigin={{
-                        vertical: "top",
-                        horizontal: "right",
-                      }}
-                      keepMounted
-                      transformOrigin={{
-                        vertical: "top",
-                        horizontal: "right",
-                      }}
-                      open={Boolean(anchorElResponsiveProducts) && menuOpen}
-                      onClose={handleCloseResponsiveProductsMenu}
-                      onMouseEnter={handleMouseEnterMenu}
-                      onMouseLeave={handleCloseResponsiveProductsMenu}
-                      sx={{
-                        mt: 1,
-                        "& .MuiPaper-root": {
-                          backgroundColor: "#d8e6ed", // Set background color
-                        },
-                      }}
-                    >
-                      {productOptions.map((option) => (
-                        <MenuItem
-                          key={option}
-                          onClick={() => {
-                             navigate(`/${option.toLowerCase().replace(/ /g, "-")}`);
-                          }}
-                          sx={{ color: "black" }} // Ensure text is readable
-                        >
-                          {option}
-                        </MenuItem>
-                      ))}
-                    </Menu>
-                  </Box>
+                      {page}
+                    </Typography>
+                  </MenuItem>
                 ) : (
                   <MenuItem
                     key={page}
@@ -211,7 +154,6 @@ function Navbar() {
           {/* Main Navigation Links (visible on medium screens and above) */}
           <Box
             sx={{
-              flexGrow: 1,
               display: { xs: "none", md: "flex" },
               justifyContent: "flex-end",
             }}
@@ -244,10 +186,8 @@ function Navbar() {
                       vertical: "top",
                       horizontal: "left",
                     }}
-                    open={Boolean(anchorElProducts) && menuOpen}
+                    open={Boolean(anchorElProducts)}
                     onClose={handleCloseProductsMenu}
-                    onMouseEnter={handleMouseEnterMenu}
-                    onMouseLeave={handleCloseProductsMenu}
                     sx={{
                       mt: 1,
                       ml: 2,
@@ -263,9 +203,13 @@ function Navbar() {
                           navigate(
                             `/${option.toLowerCase().replace(/ /g, "-")}`
                           );
+                          handleCloseProductsMenu();
                         }}
-                        sx={{ color: "black" }} // Ensure text is readable
+                        sx={{ color: "black" }}
                       >
+                        {""}
+                        <ArrowForwardIosIcon />
+                        &nbsp;
                         {option}
                       </MenuItem>
                     ))}
