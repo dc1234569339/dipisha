@@ -355,7 +355,20 @@ width: 100%;
                   overflow: hidden;
 
 }
-
+.slider {
+  display: flex;
+  transition: all 0.5s ease; /* Smooth sliding transition */
+}
+.heroimg {
+  width: 100%;
+  height: 1200px !important;
+  object-fit: fill !important;
+ 
+}
+@media (max-width: 768px) {
+  .heroimg {
+    max-height: 500px; /* Adjust this value as needed */
+  }}
 .nac{
   background-color:#f5f5dc !important;
 }

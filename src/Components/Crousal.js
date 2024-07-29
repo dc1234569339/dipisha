@@ -1,43 +1,45 @@
-import React from 'react'
-
-import Carousel from 'react-bootstrap/Carousel'
+import React from "react";
+import Slider from "react-slick";
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
+ // Import your custom CSS file here
 
 function Crousal() {
+  const settings = {
+    infinite: true,
+    speed: 500,
+    fade: true,
+    arrows: false,
+    pauseOnHover: false,
+    autoplay: true,
+  };
   return (
-    <div className="">
-      
-      
-          <div className="   ">
-            {" "}
-            <img
-              className="image s"
-              src={"/hero.png"}
-              alt="First slide"
-              resize
-              car
-            />
-          </div>
-          {/* <Carousel.Caption>
-        <h3>First slide label</h3>
-        <p>Nulla vitae elit libero, a pharetra augue mollis interdum.</p>
-      </Carousel.Caption> */}
+    <Slider {...settings} className="slider">
+      <div className="slider-item">
+        <img
+          alt="Hero"
+          src={
+            "hero.png"
+          }
+          className="heroimg"
+          draggable="false"
+          onContextMenu={(e) => e.preventDefault()}
+        />
+      </div>
+      <div className="slider-item">
+        <img
+          alt="Hero"
+          src={
+            "hero1.png"
+          }
+          className="heroimg"
+          draggable="false"
+          onContextMenu={(e) => e.preventDefault()}
+        />
+      </div>
      
-
-        {/* <Carousel.Item>
-      <img
-        className="d-block 100 w-100"
-        src={img3}
-        alt="Third slide"
-      />
-  
-      <Carousel.Caption>
-        <h3>Third slide label</h3>
-        <p>Praesent commodo cursus magna, vel scelerisque nisl consectetur.</p>
-      </Carousel.Caption>
-    </Carousel.Item> */}
- 
-    </div>
+    </Slider>
   );
 }
 
-export default Crousal
+export default Crousal;

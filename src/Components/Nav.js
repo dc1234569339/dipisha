@@ -75,7 +75,7 @@ function Navbar() {
             href=""
             sx={{
               display: "flex",
-              alignItems: "center",
+              justifyContent:"flex-end",
               textDecoration: "none",
               mr: 1,
             }}
@@ -213,7 +213,7 @@ function Navbar() {
             sx={{
               flexGrow: 1,
               display: { xs: "none", md: "flex" },
-              justifyContent: "center",
+              justifyContent: "flex-end",
             }}
           >
             {pages.map((page) =>
