@@ -5,14 +5,12 @@ import "slick-carousel/slick/slick-theme.css";
 import { Typography } from "@mui/material";
 
 const categories = [
-  { name: "Scarves", image: "bag.jpeg" },
-  { name: "Shawls", image: "bag.jpeg" },
+  { name: "Scarves", image: "scarv.jpeg" },
+  { name: "Shawls", image: "shawl.jpeg" },
   { name: "Bandana", image: "bag.jpeg" },
-  { name: "Sarongs", image: "bag.jpeg" },
-  { name: "Ponchos", image: "bag.jpeg" },
   { name: "Earrings", image: "bag.jpeg" },
-  { name: "Bangles", image: "bag.jpg" },
-  { name: "Necklaces", image: "bag.jpeg" },
+  { name: "Bangles", image: "bangle.jpeg" },
+  { name: "Necklaces", image: "neck.jpeg" },
   { name: "Bags", image: "bag.jpeg" },
 ];
 
