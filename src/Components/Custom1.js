@@ -32,7 +32,13 @@ const Customization = () => {
               marginTop: "0.5rem",
               fontSize: "1.2rem", // Increase font size
               lineHeight: "2", // Increase line height
-              textAlign: "justify", // Optional: justify text alignment for a cleaner look
+          textAlign:"justify", // Optional: justify text alignment for a cleaner look
+              whiteSpace:"normal",
+              // wordSpacing:"-2px",
+              wordBreak: "break-all"
+
+
+
             }}
           >
             At Dipisha Fashline Enterprises LLP, we understand that

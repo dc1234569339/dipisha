@@ -7,7 +7,7 @@ import { Typography } from "@mui/material";
 const categories = [
   { name: "Scarves", image: "scarv.jpeg" },
   { name: "Shawls", image: "shawl.jpeg" },
-  { name: "Bandana", image: "bag.jpeg" },
+  { name: "Bandana", image: "band.jpeg" },
   { name: "Earrings", image: "bag.jpeg" },
   { name: "Bangles", image: "bangle.jpeg" },
   { name: "Necklaces", image: "neck.jpeg" },
