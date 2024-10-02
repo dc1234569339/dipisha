@@ -54,7 +54,7 @@ function Navbar() {
             <img
               src="dipisha.png"
               alt="Dipisha Logo"
-              style={{ height: "70px", margin: "1.5px" }}
+              style={{ height: "60px", margin: "2.5px" }}
             />
           </Box>
 
@@ -95,7 +95,7 @@ function Navbar() {
               <MenuIcon />
             </IconButton>
             <Menu
-              id="menu-appbar"
+              id="menu-appbar dropdown"
               anchorEl={anchorElNav}
               anchorOrigin={{
                 vertical: "bottom",
@@ -111,13 +111,18 @@ function Navbar() {
               sx={{
                 display: { xs: "block", md: "none" },
                 "& .MuiPaper-root": {
-                  backgroundColor: "#d8e6ed", // Set background color
+                  backgroundColor: "#f5f5dc", // Set background color
                 },
               }}
             >
               {pages.map((page) =>
                 page === "Products" ? (
-                  <MenuItem key={page} onClick={handleOpenProductsMenu}>
+                  <MenuItem
+                    key={page}
+                    onClick={handleOpenProductsMenu}
+                 
+                    className="sub"
+                  >
                     <Typography
                       variant="body1"
                       textAlign="center"

@@ -7,7 +7,12 @@ const Customization2 = () => {
       <Typography
         variant="h4"
         component="h2"
-        sx={{ color: "#EF6602", marginBottom: "1rem", textAlign: "center",fontWeight:"bold" }}
+        sx={{
+          color: "#EF6602",
+          marginBottom: "1rem",
+          textAlign: "center",
+          fontWeight: "bold",
+        }}
       >
         Custom Jewelery
       </Typography>
@@ -31,7 +36,9 @@ const Customization2 = () => {
               marginTop: "0.5rem",
               fontSize: "1.2rem", // Increase font size
               lineHeight: "2.5", // Increase line height
-              textAlign: "justify", // Optional: justify text alignment for a cleaner look
+              textAlign: "justify",
+              fontWeight: "600",
+              wordBreak: "break-all", // Optional: justify text alignment for a cleaner look
             }}
           >
             Our customization service for jewelry is designed to provide a

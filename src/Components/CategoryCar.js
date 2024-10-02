@@ -8,7 +8,7 @@ const categories = [
   { name: "Scarves", image: "scarv.jpeg" },
   { name: "Shawls", image: "shawl.jpeg" },
   { name: "Bandana", image: "band.jpeg" },
-  { name: "Earrings", image: "bag.jpeg" },
+  { name: "Earrings", image: "earing.png" },
   { name: "Bangles", image: "bangle.jpeg" },
   { name: "Necklaces", image: "neck.jpeg" },
   { name: "Bags", image: "bag.jpeg" },

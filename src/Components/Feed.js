@@ -38,11 +38,11 @@ function Feed() {
                 fontSize: "1.2rem",
                 lineHeight: "2.5",
                 textAlign: {
-                  xs: "left",
+                  xs: "justify",
                   md: "justify",
                 },
                 fontWeight: "600",
-                hyphens: "auto",
+                wordBreak: "break-all",
               }}
             >
               At Dipisha Fashline Enterprises LLP, we are dedicated to
@@ -65,7 +65,7 @@ function Feed() {
             fontWeight: "bold",
           }}
         >
-         Our Mission 
+          Our Mission
         </Typography>
         <Grid container spacing={2} alignItems="center">
           <Grid item xs={12} md={4}>
@@ -88,11 +88,11 @@ function Feed() {
                 fontSize: "1.2rem",
                 lineHeight: "2.5",
                 textAlign: {
-                  xs: "left",
+                  xs: "justify",
                   md: "justify",
                 },
+                wordBreak: "break-all",
                 fontWeight: "600",
-                hyphens: "auto",
               }}
             >
               Our mission is to provide the highest quality scarves and jewelry
@@ -117,7 +117,7 @@ function Feed() {
             fontWeight: "bold",
           }}
         >
-        Our Vision 
+          Our Vision
         </Typography>
         <Grid container spacing={2} alignItems="center">
           <Grid item xs={12} md={4}>
@@ -134,17 +134,17 @@ function Feed() {
           <Grid item xs={12} md={8}>
             <Typography
               variant="body1"
+              align="justify"
+              paragraph="true"
               sx={{
                 color: "#E8E8E8",
                 marginTop: "0.5rem",
                 fontSize: "1.2rem",
                 lineHeight: "2.5",
-                textAlign: {
-                  xs: "left",
-                  md: "justify",
-                },
+                wordBreak: "break-all",
                 fontWeight: "600",
-                hyphens: "auto",
+                textJustify: "distribute",
+                textAlignLast: "left",
               }}
             >
               Our vision is to be a leading global exporter of scarves and
