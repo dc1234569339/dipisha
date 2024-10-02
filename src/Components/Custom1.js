@@ -7,7 +7,12 @@ const Customization = () => {
       <Typography
         variant="h4"
         component="h2"
-        sx={{ color: "#FF8C00", marginBottom: "1rem", textAlign: "center",fontWeight:"bold" }}
+        sx={{
+          color: "#FF8C00",
+          marginBottom: "1rem",
+          textAlign: "center",
+          fontWeight: "bold",
+        }}
       >
         Customization
       </Typography>
@@ -20,7 +25,6 @@ const Customization = () => {
             sx={{
               width: "100%",
               borderRadius: "8px",
-             
             }}
           />
         </Grid>
@@ -32,13 +36,14 @@ const Customization = () => {
               marginTop: "0.5rem",
               fontSize: "1.2rem", // Increase font size
               lineHeight: "2.5", // Increase line height
-          textAlign:"justify", // Optional: justify text alignment for a cleaner look
-              whiteSpace:"normal",
+              textAlign: {
+                xs: "left",
+                md: "justify",
+              }, // Optional: justify text alignment for a cleaner look
+              whiteSpace: "normal",
               // wordSpacing:"-2px",
-             wordBreak: "break-all",
-fontWeight: "600",
 
-
+              fontWeight: "600",
             }}
           >
             At Dipisha Fashline Enterprises LLP, we understand that

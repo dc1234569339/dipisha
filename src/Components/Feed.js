@@ -38,11 +38,11 @@ function Feed() {
                 fontSize: "1.2rem",
                 lineHeight: "2.5",
                 textAlign: {
-                  xs: "justify",
+                  xs: "left",
                   md: "justify",
                 },
                 fontWeight: "600",
-                wordBreak: "break-all",
+               
               }}
             >
               At Dipisha Fashline Enterprises LLP, we are dedicated to
@@ -88,10 +88,10 @@ function Feed() {
                 fontSize: "1.2rem",
                 lineHeight: "2.5",
                 textAlign: {
-                  xs: "justify",
+                  xs: "left",
                   md: "justify",
                 },
-                wordBreak: "break-all",
+                
                 fontWeight: "600",
               }}
             >
@@ -113,7 +113,7 @@ function Feed() {
           sx={{
             color: "#FF8C00",
             marginBottom: "1rem",
-            textAlign: "center",
+            textAlign: "left",
             fontWeight: "bold",
           }}
         >
@@ -134,14 +134,17 @@ function Feed() {
           <Grid item xs={12} md={8}>
             <Typography
               variant="body1"
-              align="justify"
+              align="left"
               paragraph="true"
               sx={{
                 color: "#E8E8E8",
                 marginTop: "0.5rem",
                 fontSize: "1.2rem",
                 lineHeight: "2.5",
-                wordBreak: "break-all",
+                 textAlign: {
+                  xs: "left",
+                  md: "justify",
+                },
                 fontWeight: "600",
                 textJustify: "distribute",
                 textAlignLast: "left",

@@ -36,9 +36,12 @@ const Customization2 = () => {
               marginTop: "0.5rem",
               fontSize: "1.2rem", // Increase font size
               lineHeight: "2.5", // Increase line height
-              textAlign: "justify",
+              textAlign: {
+                xs: "left",
+                md: "justify",
+              },
               fontWeight: "600",
-              wordBreak: "break-all", // Optional: justify text alignment for a cleaner look
+              // Optional: justify text alignment for a cleaner look
             }}
           >
             Our customization service for jewelry is designed to provide a
