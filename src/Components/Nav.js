@@ -31,10 +31,12 @@ function Navbar() {
 
   const handleOpenProductsMenu = (event) => {
     setAnchorElProducts(event.currentTarget);
+
   };
 
   const handleCloseProductsMenu = () => {
-    setAnchorElProducts(null);
+     setAnchorElProducts(null);
+     handleCloseNavMenu()
   };
 
   return (
@@ -192,6 +194,7 @@ function Navbar() {
                       horizontal: "left",
                     }}
                     open={Boolean(anchorElProducts)}
+                    
                     onClose={handleCloseProductsMenu}
                     sx={{
                       mt: 1,
