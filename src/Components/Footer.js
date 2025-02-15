@@ -81,7 +81,7 @@ function Footer() {
           <Grid item xs={12} sm={6} md={6}>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               Contact Us: <PhoneIcon />
-              981 949 0635
+              +91 981 949 0635
             </Typography>
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               Email Us: <EmailIcon />{" "}
