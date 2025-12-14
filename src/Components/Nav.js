@@ -36,8 +36,8 @@ function Navbar() {
   };
 
   const handleCloseProductsMenu = () => {
-     setAnchorElProducts(null);
-     handleCloseNavMenu()
+    setAnchorElProducts(null);
+    handleCloseNavMenu()
   };
 
   return (
@@ -46,7 +46,7 @@ function Navbar() {
         <Toolbar disableGutters>
           <Box
             component="a"
-            href=""
+            href="/"
             sx={{
               display: "flex",
               alignItems: "center",
@@ -123,7 +123,7 @@ function Navbar() {
                   <MenuItem
                     key={page}
                     onClick={handleOpenProductsMenu}
-                 
+
                     className="sub"
                   >
                     <Typography
@@ -195,7 +195,7 @@ function Navbar() {
                       horizontal: "left",
                     }}
                     open={Boolean(anchorElProducts)}
-                    
+
                     onClose={handleCloseProductsMenu}
                     sx={{
                       mt: 1,
