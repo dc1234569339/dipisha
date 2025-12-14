@@ -20,8 +20,8 @@ const Customization = () => {
       <Grid container spacing={2} alignItems="center">
         <Grid item xs={12} md={4}>
           <Box
-            component={getOptimizedImagePath("img")}
-            src="Designer.png"
+          component={"img"}
+            src={getOptimizedImagePath("img")}
             alt="Customization"
             sx={{
               width: "100%",
