@@ -13,6 +13,7 @@ import {
 import MenuIcon from "@mui/icons-material/Menu";
 import { useNavigate } from "react-router-dom";
 import ArrowForwardIosIcon from "@mui/icons-material/ArrowForwardIos";
+import { getOptimizedImagePath } from "../constants";
 const pages = ["Home", "About Us", "Products", "Contact Us"];
 const productOptions = ["Jewelry", "Scarf"];
 
@@ -54,7 +55,7 @@ function Navbar() {
             }}
           >
             <img
-              src="dipisha.png"
+              src={getOptimizedImagePath("dipisha.png")}
               alt="Dipisha Logo"
               style={{ height: "60px", margin: "2.5px" }}
             />

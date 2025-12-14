@@ -2,6 +2,7 @@ import React from "react";
 import Slider from "react-slick";
 import "./car.css";
 import { Typography } from "@mui/material";
+import { getOptimizedImagePath } from "../constants";
 const ScarfCall = ({ category, images }) => {
   const slidesToShow = Math.min(4, images.length);
 
@@ -51,7 +52,7 @@ const ScarfCall = ({ category, images }) => {
         {images.map((image, index) => (
           <div key={index} >
             <img
-              src={image}
+              src={getOptimizedImagePath(image)}
               alt={`${category} - ${index + 1}`}
               draggable="false"
               

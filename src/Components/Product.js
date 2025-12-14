@@ -3,6 +3,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { Typography } from "@mui/material";
+import { getOptimizedImagePath } from "../constants";
 
 function Product({ categories, heading }) {
   const settings = {
@@ -72,7 +73,7 @@ function Product({ categories, heading }) {
               className="image-container"
             >
               <img
-                src={category.image}
+                src={getOptimizedImagePath(category.image)}
                 alt={category.name}
               
                 className="zoom-image"
