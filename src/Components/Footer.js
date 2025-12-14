@@ -47,7 +47,7 @@ function Footer() {
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               <MuiLink
                 component={Link}
-                to="/about"
+                to="/about-us"
                 color="inherit"
                 underline="hover"
               >
@@ -57,18 +57,27 @@ function Footer() {
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               <MuiLink
                 component={Link}
-                to="/products"
+                to="/jewelry"
                 color="inherit"
                 underline="hover"
               >
-                Our Products
+                Jewelry
               </MuiLink>
             </Typography>
-
             <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
               <MuiLink
                 component={Link}
-                to="/contact"
+                to="/scarf"
+                color="inherit"
+                underline="hover"
+              >
+                Scarves
+              </MuiLink>
+            </Typography>
+            <Typography variant="body1" sx={{ mb: 1, fontWeight: "bold" }}>
+              <MuiLink
+                component={Link}
+                to="/contact-us"
                 color="inherit"
                 underline="hover"
               >
