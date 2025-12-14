@@ -22,7 +22,7 @@ function Feed() {
           <Grid item xs={12} md={4}>
             <Box
               component={"img"}
-              src={getOptimizedImagePath("img")}
+              src={getOptimizedImagePath("about.png")}
               alt="Customization"
               sx={{
                 width: "100%",
@@ -72,7 +72,7 @@ function Feed() {
           <Grid item xs={12} md={4}>
             <Box
               component={"img"}
-              src={getOptimizedImagePath("img")}
+              src={getOptimizedImagePath("mission.png")}
               alt="Customization"
               sx={{
                 width: "100%",
@@ -124,7 +124,7 @@ function Feed() {
           <Grid item xs={12} md={4}>
             <Box
               component={"img"}
-              src={getOptimizedImagePath("img")}
+              src={getOptimizedImagePath("vision.png")}
               alt="Customization"
               sx={{
                 width: "100%",

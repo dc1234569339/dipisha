@@ -21,7 +21,7 @@ const Customization = () => {
         <Grid item xs={12} md={4}>
           <Box
           component={"img"}
-            src={getOptimizedImagePath("img")}
+            src={getOptimizedImagePath("Designer.png")}
             alt="Customization"
             sx={{
               width: "100%",
