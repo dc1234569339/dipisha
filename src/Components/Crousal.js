@@ -31,7 +31,7 @@ function Crousal() {
         <img
           alt="Hero"
           src={
-            getOptimizedImagePath("hero1.png")
+            getOptimizedImagePath("hero1.jpg")
           }
           className="heroimg"
           draggable="false"
