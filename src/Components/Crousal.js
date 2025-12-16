@@ -8,7 +8,7 @@ import { getOptimizedImagePath } from "../constants";
 function Crousal() {
   const settings = {
     infinite: true,
-    speed: 500,
+    speed: 1000,
     fade: true,
     arrows: false,
     pauseOnHover: false,
