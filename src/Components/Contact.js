@@ -182,6 +182,7 @@ function Contact() {
                   required
                   margin="normal"
                   variant="outlined"
+                  spellCheck="false"
                   InputProps={{
                     style: { color: "#d8e6ed" },
                     sx: {
@@ -194,6 +195,14 @@ function Contact() {
                       "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
                         borderColor: "#EF6602",
                       },
+                      "input:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
+                      "textarea:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
                     },
                   }}
                   InputLabelProps={{
@@ -204,6 +213,7 @@ function Contact() {
                   fullWidth
                   label="Your Email"
                   name="email"
+                  spellCheck="false"
                   value={formData.email}
                   onChange={handleChange}
                   required
@@ -221,6 +231,14 @@ function Contact() {
                       "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
                         borderColor: "#EF6602",
                       },
+                       "input:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
+                      "textarea:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
                     },
                   }}
                   InputLabelProps={{
@@ -233,13 +251,10 @@ function Contact() {
                   name="contactNumber"
                   value={formData.contactNumber}
                   onChange={handleChange}
+                  spellCheck="false"
                   required
                   margin="normal"
                   variant="outlined"
-                  inputProps={{
-                    pattern: "\\d{10}",
-                    title: "Please enter a valid 10-digit contact number.",
-                  }}
                   InputProps={{
                     style: { color: "#d8e6ed" },
                     sx: {
@@ -251,6 +266,14 @@ function Contact() {
                       },
                       "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
                         borderColor: "#EF6602",
+                      },
+                       "input:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
+                      "textarea:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
                       },
                     },
                   }}
@@ -265,6 +288,7 @@ function Contact() {
                   value={formData.subject}
                   onChange={handleChange}
                   required
+                  spellCheck="false"
                   margin="normal"
                   variant="outlined"
                   InputProps={{
@@ -278,6 +302,14 @@ function Contact() {
                       },
                       "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
                         borderColor: "#EF6602",
+                      },
+                       "input:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
+                      "textarea:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
                       },
                     },
                   }}
@@ -294,6 +326,7 @@ function Contact() {
                   required
                   margin="normal"
                   variant="outlined"
+                  spellCheck="false"
                   multiline
                   rows={4}
                   InputProps={{
@@ -307,6 +340,14 @@ function Contact() {
                       },
                       "&.Mui-focused .MuiOutlinedInput-notchedOutline": {
                         borderColor: "#EF6602",
+                      },
+                       "input:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
+                      },
+                      "textarea:-webkit-autofill": {
+                        "-webkit-text-fill-color": "#d8e6ed",
+                        "transition": "background-color 5000s ease-in-out 0s",
                       },
                     },
                   }}

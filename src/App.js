@@ -15,9 +15,11 @@ import Nav from "./Components/Nav";
 import Contact from "./Components/Contact";
 import ProductJ from "./Components/ProductJ";
 import Scarf from "./Components/Scarf";
+import ScrollToTop from "./Components/ScrollToTop";
 function App() {
   return (
     <BrowserRouter>
+    <ScrollToTop />
       <Nav />
 
       <Routes>
