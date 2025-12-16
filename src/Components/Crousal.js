@@ -9,7 +9,7 @@ function Crousal() {
   const settings = {
     infinite: true,
     speed: 800,
-    autoplaySpeed: 2000,
+    autoplaySpeed: 4000,
     fade: true,
     arrows: false,
     pauseOnHover: false,
