@@ -22,7 +22,7 @@ function Feed() {
           <Grid item xs={12} md={4}>
             <Box
               component={"img"}
-              src={getOptimizedImagePath("about.png")}
+              src={getOptimizedImagePath("About.png")}
               alt="Customization"
               sx={{
                 width: "100%",
